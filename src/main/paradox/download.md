@@ -76,7 +76,7 @@ There is also a milestone release, providing a preview for the upcoming major ve
 
 ## Pekko SBT Paradox
 
-* [apache-pekko-sbt-paradox-1.0.1-incubating-src-20240305.tgz](https://www.apache.org/dyn/closer.lua/incubator/pekko/SBT-PARADOX-1.0.1/apache-pekko-sbt-paradox-1.0.1-incubating-src-20240305.tgz) signature: ([asc](https://downloads.apache.org/incubator/pekko/SBT-PARADOX-1.0.1/apache-pekko-sbt-paradox-1.0.1-incubating-src-20240305.tgz.asc)) checksum: ([sha512](https://downloads.apache.org/incubator/pekko/SBT-PARADOX-1.0.1/apache-pekko-sbt-paradox-1.0.1-incubating-src-20240305.tgz.sha512))
+* [apache-pekko-sbt-paradox-2.0.0-src-20261123.tgz](https://www.apache.org/dyn/closer.lua/pekko/SBT-PARADOX-2.0.0/apache-pekko-sbt-paradox-2.0.0-src-20261123.tgz) signature: ([asc](https://downloads.apache.org/pekko/SBT-PARADOX-2.0.0/apache-pekko-sbt-paradox-2.0.0-src-20261123.tgz.asc)) checksum: ([sha512](https://downloads.apache.org/pekko/SBT-PARADOX-2.0.0/apache-pekko-sbt-paradox-2.0.0-src-20261123.tgz.sha512))
 
 ## Archives
 
@@ -99,12 +99,12 @@ are named after the files they relate to but have `.asc`.
 
 To verify the SHA digests, you need the `.tgz` and its associated `.tgz.sha512` file. An example command:
 ```
-sha512sum -c apache-pekko-sbt-paradox-1.0.1-incubating-src-20240305.tgz.sha512
+sha512sum -c apache-pekko-sbt-paradox-2.0.0-src-20261123.tgz.sha512
 ```
 
 Returns:
 ```
-apache-pekko-sbt-paradox-1.0.1-incubating-src-20240305.tgz: OK
+apache-pekko-sbt-paradox-2.0.0-src-20261123.tgz: OK
 ```
 ### Verifying Signatures
 
@@ -117,25 +117,23 @@ gpg --import KEYS
 
 To verify the SHA digests, you need the `.tgz` and its associated `.tgz.asc` file. An example command:
 ```
-gpg --verify apache-pekko-sbt-paradox-1.0.1-incubating-src-20240305.tgz.asc apache-pekko-sbt-paradox-1.0.1-incubating-src-20240305.tgz
+gpg --verify apache-pekko-sbt-paradox-2.0.0-src-20261123.tgz.asc apache-pekko-sbt-paradox-2.0.0-src-20261123.tgz
 ```
 
 Returns:
 ```
-gpg: Signature made Tue  5 Mar 11:36:27 2024 CET
-gpg:                using RSA key 3FD458B4420059F1F97C2563F6A21ED3A05F7F7B
-gpg: Good signature from "Matthew de Detrich (CODE SIGNING KEY) <mdedetrich@apache.org>" [unknown]
+gpg: Signature made Sat 28 Nov 09:44:29 2026 GMT
+gpg:                using RSA key FF57819E1093DB1D873D4E9B54C2289D26FB841D
+gpg: Good signature from "Apache Pekko Automated Release Signing <private@pekko.apache.org>" [unknown]
 gpg: WARNING: This key is not certified with a trusted signature!
 gpg:          There is no indication that the signature belongs to the owner.
-Primary key fingerprint: 3FD4 58B4 4200 59F1 F97C  2563 F6A2 1ED3 A05F 7F7B
+Primary key fingerprint: FF57 819E 1093 DB1D 873D  4E9B 54C2 289D 26FB 841D
 ```
 You should also verify the key using a command like:
 
 ```
-% gpg --fingerprint 3FD458B4420059F1F97C2563F6A21ED3A05F7F7B
-pub   rsa4096 2023-06-16 [SC]
-      3FD4 58B4 4200 59F1 F97C  2563 F6A2 1ED3 A05F 7F7B
-uid           [ unknown] Matthew de Detrich (CODE SIGNING KEY) <mdedetrich@apache.org>
-sub   rsa4096 2023-06-16 [E]
-sub   rsa4096 2023-06-16 [A]
+% gpg --fingerprint FF57819E1093DB1D873D4E9B54C2289D26FB841D
+pub   rsa4096 2025-11-10 [SC]
+      FF57 819E 1093 DB1D 873D  4E9B 54C2 289D 26FB 841D
+uid           [ unknown] Apache Pekko Automated Release Signing <private@pekko.apache.org>
 ```
