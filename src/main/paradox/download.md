@@ -28,12 +28,8 @@ These jars relate to the source downloads you find linked below.
 
 ## Pekko Management
 
-* [apache-pekko-management-1.2.1-src-20260306.tgz](https://www.apache.org/dyn/closer.lua/pekko/MANAGEMENT-1.2.1/apache-pekko-management-1.2.1-src-20260306.tgz) signature: ([asc](https://downloads.apache.org/pekko/MANAGEMENT-1.2.1/apache-pekko-management-1.2.1-src-20260306.tgz.asc)) checksum: ([sha512](https://downloads.apache.org/pekko/MANAGEMENT-1.2.1/apache-pekko-management-1.2.1-src-20260306.tgz.sha512))
+* [apache-pekko-management-2.0.0-src-20261130.tgz](https://www.apache.org/dyn/closer.lua/pekko/MANAGEMENT-2.0.0/apache-pekko-management-2.0.0-src-20261130.tgz) signature: ([asc](https://downloads.apache.org/pekko/MANAGEMENT-2.0.0/apache-pekko-management-2.0.0-src-20261130.tgz.asc)) checksum: ([sha512](https://downloads.apache.org/pekko/MANAGEMENT-2.0.0/apache-pekko-management-2.0.0-src-20261130.tgz.sha512))
 * [Release Notes](https://pekko.apache.org/docs/pekko-management/current/release-notes/index.html)
-
-There is also a milestone release, providing a preview for the upcoming major version:
-
-* [apache-pekko-management-2.0.0-M1-src-20260417.tgz](https://www.apache.org/dyn/closer.lua/pekko/MANAGEMENT-2.0.0-M1/apache-pekko-management-2.0.0-M1-src-20260417.tgz) signature: ([asc](https://downloads.apache.org/pekko/MANAGEMENT-2.0.0-M1/apache-pekko-management-2.0.0-M1-src-20260417.tgz.asc)) checksum: ([sha512](https://downloads.apache.org/pekko/MANAGEMENT-2.0.0-M1/apache-pekko-management-2.0.0-M1-src-20260417.tgz.sha512))
 
 ## Pekko Connectors
 
