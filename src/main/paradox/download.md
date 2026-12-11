@@ -43,7 +43,7 @@ These jars relate to the source downloads you find linked below.
 
 ## Pekko Persistence Cassandra
 
-* [apache-pekko-persistence-cassandra-1.1.0-src-20250116.tgz](https://www.apache.org/dyn/closer.lua/pekko/PERSISTENCE-CASSANDRA-1.1.0/apache-pekko-persistence-cassandra-1.1.0-src-20250116.tgz) signature: ([asc](https://downloads.apache.org/pekko/PERSISTENCE-CASSANDRA-1.1.0/apache-pekko-persistence-cassandra-1.1.0-src-20250116.tgz.asc)) checksum: ([sha512](https://downloads.apache.org/pekko/PERSISTENCE-CASSANDRA-1.1.0/apache-pekko-persistence-cassandra-1.1.0-src-20250116.tgz.sha512))
+* [apache-pekko-persistence-cassandra-2.0.0-src-20261207.tgz](https://www.apache.org/dyn/closer.lua/pekko/PERSISTENCE-CASSANDRA-2.0.0/apache-pekko-persistence-cassandra-2.0.0-src-20261207.tgz) signature: ([asc](https://downloads.apache.org/pekko/PERSISTENCE-CASSANDRA-2.0.0/apache-pekko-persistence-cassandra-2.0.0-src-20261207.tgz.asc)) checksum: ([sha512](https://downloads.apache.org/pekko/PERSISTENCE-CASSANDRA-2.0.0/apache-pekko-persistence-cassandra-2.0.0-src-20261207.tgz.sha512))
 * [Release Notes](https://pekko.apache.org/docs/pekko-persistence-cassandra/current/release-notes/index.html)
 
 ## Pekko Persistence DynamoDB
