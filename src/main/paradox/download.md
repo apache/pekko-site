@@ -48,7 +48,7 @@ These jars relate to the source downloads you find linked below.
 
 ## Pekko Persistence DynamoDB
 
-* [apache-pekko-persistence-dynamodb-1.1.0-src-20241020.tgz](https://www.apache.org/dyn/closer.lua/pekko/PERSISTENCE-DYNAMODB-1.1.0/apache-pekko-persistence-dynamodb-1.1.0-src-20241020.tgz) signature: ([asc](https://downloads.apache.org/pekko/PERSISTENCE-DYNAMODB-1.1.0/apache-pekko-persistence-dynamodb-1.1.0-src-20241020.tgz.asc)) checksum: ([sha512](https://downloads.apache.org/pekko/PERSISTENCE-DYNAMODB-1.1.0/apache-pekko-persistence-dynamodb-1.1.0-src-20241020.tgz.sha512))
+* [apache-pekko-persistence-dynamodb-2.0.0-src-20261214.tgz](https://www.apache.org/dyn/closer.lua/pekko/PERSISTENCE-DYNAMODB-2.0.0/apache-pekko-persistence-dynamodb-2.0.0-src-20261214.tgz) signature: ([asc](https://downloads.apache.org/pekko/PERSISTENCE-DYNAMODB-2.0.0/apache-pekko-persistence-dynamodb-2.0.0-src-20261214.tgz.asc)) checksum: ([sha512](https://downloads.apache.org/pekko/PERSISTENCE-DYNAMODB-2.0.0/apache-pekko-persistence-dynamodb-2.0.0-src-20261214.tgz.sha512))
 * [Release Notes](https://github.com/apache/pekko-persistence-dynamodb/blob/main/CHANGELOG.md)
 
 ## Pekko Persistence JDBC
