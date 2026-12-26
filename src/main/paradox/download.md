@@ -13,7 +13,7 @@ These jars relate to the source downloads you find linked below.
 
 ## Pekko Core
 
-* [apache-pekko-2.0.0-src-20261102.tgz](https://www.apache.org/dyn/closer.lua/pekko/2.0.0/apache-pekko-2.0.0-src-20261102.tgz) signature: ([asc](https://downloads.apache.org/pekko/2.0.0/apache-pekko-2.0.0-src-20261102.tgz.asc)) checksum: ([sha512](https://downloads.apache.org/pekko/2.0.0/apache-pekko-2.0.0-src-20261102.tgz.sha512))
+* [apache-pekko-2.1.0-src-20261221.tgz](https://www.apache.org/dyn/closer.lua/pekko/2.1.0/apache-pekko-2.1.0-src-20261221.tgz) signature: ([asc](https://downloads.apache.org/pekko/2.1.0/apache-pekko-2.1.0-src-20261221.tgz.asc)) checksum: ([sha512](https://downloads.apache.org/pekko/2.1.0/apache-pekko-2.1.0-src-20261221.tgz.sha512))
 * [Release Notes](https://pekko.apache.org/docs/pekko/current/release-notes/index.html)
 
 ## Pekko HTTP
