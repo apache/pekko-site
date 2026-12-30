@@ -58,12 +58,8 @@ These jars relate to the source downloads you find linked below.
 
 ## Pekko Persistence R2DBC
 
-* [apache-pekko-persistence-r2dbc-1.2.0-src-20260622.tgz](https://www.apache.org/dyn/closer.lua/pekko/PERSISTENCE-R2DBC-1.2.0/apache-pekko-persistence-r2dbc-1.2.0-src-20260622.tgz) signature: ([asc](https://downloads.apache.org/pekko/PERSISTENCE-R2DBC-1.2.0/apache-pekko-persistence-r2dbc-1.2.0-src-20260622.tgz.asc)) checksum: ([sha512](https://downloads.apache.org/pekko/PERSISTENCE-R2DBC-1.2.0/apache-pekko-persistence-r2dbc-1.2.0-src-20260622.tgz.sha512))
+* [apache-pekko-persistence-r2dbc-2.0.0-src-20261226.tgz](https://www.apache.org/dyn/closer.lua/pekko/PERSISTENCE-R2DBC-2.0.0/apache-pekko-persistence-r2dbc-2.0.0-src-20261226.tgz) signature: ([asc](https://downloads.apache.org/pekko/PERSISTENCE-R2DBC-2.0.0/apache-pekko-persistence-r2dbc-2.0.0-src-20261226.tgz.asc)) checksum: ([sha512](https://downloads.apache.org/pekko/PERSISTENCE-R2DBC-2.0.0/apache-pekko-persistence-r2dbc-2.0.0-src-20261226.tgz.sha512))
 * [Release Notes](https://pekko.apache.org/docs/pekko-persistence-r2dbc/current/release-notes/index.html)
-
-There is also a milestone release, providing a preview for the upcoming major version:
-
-* [apache-pekko-persistence-r2dbc-2.0.0-M1-src-20260523.tgz](https://www.apache.org/dyn/closer.lua/pekko/PERSISTENCE-R2DBC-2.0.0-M1/apache-pekko-persistence-r2dbc-2.0.0-M1-src-20260523.tgz) signature: ([asc](https://downloads.apache.org/pekko/PERSISTENCE-R2DBC-2.0.0-M1/apache-pekko-persistence-r2dbc-2.0.0-M1-src-20260523.tgz.asc)) checksum: ([sha512](https://downloads.apache.org/pekko/PERSISTENCE-R2DBC-2.0.0-M1/apache-pekko-persistence-r2dbc-2.0.0-M1-src-20260523.tgz.sha512))
 
 ## Pekko Projection
 
